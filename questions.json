@@ -1,6 +1,6 @@
 {
   "lastReviewed": "2026-11-25",
-  "status": "Original educational questions, Batch 03; 61 new exam-style questions pending independent clinical editorial verification. Not official RCOG/Egyptian Fellowship exam material.",
+  "status": "Original educational questions; 67 existing questions preserved and 80 author-approved V2.0 SBAs added. Semantic overlap and independent guideline verification remain to be completed. Not official RCOG/Egyptian Fellowship exam material.",
   "questions": [
     {
       "id": "SBA-001",
@@ -1602,6 +1602,1590 @@
       "sourceDate": "NICE NG201; verified 2026-11-25",
       "reviewStatus": "Pending editorial approval",
       "difficulty": "Advanced"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A 29-year-old woman with epilepsy is taking sodium valproate and wants to conceive in 3 months. She has been seizure-free for 2 years. What is the SINGLE BEST initial action?",
+      "options": [
+        "Stop valproate today and start folic acid",
+        "Refer for specialist review to consider a safer effective antiseizure regimen before conception",
+        "Continue valproate unchanged until a positive pregnancy test",
+        "Delay all counselling until the first antenatal visit",
+        "Replace valproate with an arbitrary low dose of lamotrigine immediately"
+      ],
+      "answer": 1,
+      "rationale": "Medication changes require individualised neurology–obstetric planning before conception. Abrupt withdrawal can provoke tonic–clonic seizures; a substitute must be effective for the seizure syndrome. Exam trap: Do not confuse avoiding valproate when possible with abrupt cessation of necessary treatment.",
+      "id": "V20-PRE-B01-01",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman with type 1 diabetes has HbA1c 10.4% and proliferative retinopathy. She requests pregnancy this month. Which is the BEST advice?",
+      "options": [
+        "Proceed with conception and reassess at 12 weeks",
+        "Give folic acid alone and proceed",
+        "Advise postponing conception while optimising glycaemia and arranging retinal treatment",
+        "Stop insulin and change to diet alone",
+        "Begin aspirin before conception instead of glucose optimisation"
+      ],
+      "answer": 2,
+      "rationale": "Poor preconception glycaemic control increases miscarriage and congenital anomaly risks. Retinopathy needs assessment and treatment; contraception should be continued until a safer plan is achieved. Exam trap: The historical HbA1c target in the notes is< 6.1% ; contemporary targets vary, but> 10% is clearly unsafe for immediate planning.",
+      "id": "V20-PRE-B01-02",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman with a previous pregnancy affected by an open neural tube defect requests preconception advice. Which folate regimen is MOST appropriate under the high-risk protocol used in this chapter?",
+      "options": [
+        "400 micrograms once weekly",
+        "400 micrograms daily from 20 weeks",
+        "5 mg daily beginning before conception and continuing through the first trimester",
+        "5 mg only after the anomaly scan",
+        "No folate if diet is balanced"
+      ],
+      "answer": 2,
+      "rationale": "A previous NTD-affected pregnancy is a major indication for high-dose folic acid before conception and through 12 weeks ; follow the locally adopted 4–5 mg high-risk protocol. Exam trap: High-risk dosing is not the routine 0.4–0.8 mg daily regimen.",
+      "id": "V20-PRE-B01-03",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman planning pregnancy has no chronic illness. She asks for all listed investigations including tuberculin testing, lead level and phenylalanine. What is the BEST approach?",
+      "options": [
+        "Order every test routinely",
+        "Offer no assessment because she is asymptomatic",
+        "Take history and perform risk-based testing rather than a universal laboratory panel",
+        "Order only a tuberculin skin test",
+        "Order phenylalanine in every woman"
+      ],
+      "answer": 2,
+      "rationale": "Preconception screening is tailored to medical history, exposures, family history, immunisation and infection risk. Exam trap: A list of possible tests is not a mandatory universal panel.",
+      "id": "V20-PRE-B01-04",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A patient with maternal phenylketonuria wants to conceive. Which preconception result best matches the chapter target?",
+      "options": [
+        "Phenylalanine 10 mg/dL for 2 weeks",
+        "Phenylalanine 5 mg/dL sustained for 3 months",
+        "Phenylalanine 12 mg/dL on one occasion",
+        "Phenylalanine 6 g/dL for 3 months",
+        "Phenylalanine monitoring only after conception"
+      ],
+      "answer": 1,
+      "rationale": "The teaching target is phenylalanine< 6 mg/dL ( 360 micromol/L) for at least 3 months before conception, with ongoing specialist metabolic monitoring. Exam trap: Distinguish mg/dL from g/dL and a sustained target from a single reading.",
+      "id": "V20-PRE-B01-05",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A 34-year-old woman with chronic hypertension takes ramipril and is considering pregnancy. Which is the BEST preconception plan?",
+      "options": [
+        "Stop all BP drugs and accept uncontrolled hypertension",
+        "Continue ramipril until fetal heartbeat is seen",
+        "Review renal function and end-organ status, then change to a pregnancy-compatible antihypertensive",
+        "Add an angiotensin receptor blocker",
+        "Prescribe warfarin to prevent pre-eclampsia"
+      ],
+      "answer": 2,
+      "rationale": "ACE inhibitors/ARBs require review and replacement before pregnancy where possible; control BP and assess renal function/proteinuria. Exam trap: The answer is neither continued fetotoxic exposure nor untreated hypertension.",
+      "id": "V20-PRE-B01-06",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman with previous severe pre-eclampsia requiring delivery at 30 weeks asks when to start low-dose aspirin in a future pregnancy. Which is the BEST response?",
+      "options": [
+        "Start aspirin 6 months before conception in every case",
+        "Start prophylaxis during pregnancy according to guideline timing after risk assessment",
+        "Never prescribe aspirin after pre-eclampsia",
+        "Wait until pre-eclampsia recurs",
+        "Start aspirin only after delivery"
+      ],
+      "answer": 1,
+      "rationale": "Prior early-onset pre-eclampsia increases recurrence risk; aspirin prophylaxis is generally started in early pregnancy under the relevant protocol, not routinely months before conception. Exam trap: Separate risk counselling before conception from the timing of prophylaxis during pregnancy.",
+      "id": "V20-PRE-B01-07",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman with BMI 34 kg/m² requests counselling before conception. Which statement is MOST accurate?",
+      "options": [
+        "Obesity lowers miscarriage risk",
+        "Obesity increases GDM, hypertensive disorders and the chance of fetal macrosomia/shoulder dystocia",
+        "Obesity eliminates the need for folate",
+        "Weight reduction should begin only after 28 weeks",
+        "Bariatric surgery makes pregnancy safe immediately"
+      ],
+      "answer": 1,
+      "rationale": "Maternal obesity increases metabolic, obstetric and fetal risks; offer achievable weight optimisation and comorbidity assessment before conception. Exam trap: Remember maternal and offspring risks; avoid assuming bariatric surgery permits immediate conception.",
+      "id": "V20-PRE-B01-08",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A patient who is rubella-seronegative wants to conceive next week. Which is the BEST advice?",
+      "options": [
+        "Give MMR during the first trimester",
+        "Vaccinate before pregnancy and avoid conception for the recommended interval",
+        "Ignore immunity if she is asymptomatic",
+        "Use antibiotics instead of vaccination",
+        "Give MMR immediately after a positive pregnancy test"
+      ],
+      "answer": 1,
+      "rationale": "MMR is a live vaccine, used before conception when indicated; pregnancy should be avoided for 28 days after vaccination under commonly used guidance. Exam trap: Live vaccination is a preconception action, not a pregnancy treatment.",
+      "id": "V20-PRE-B01-09",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman drinks approximately 260 mg caffeine daily and cites an older note allowing less than 300 mg/day. What is the BEST current counselling?",
+      "options": [
+        "260 mg is guaranteed harmless",
+        "Increase caffeine to 300 mg/day",
+        "Aim for no more than 200 mg/day when planning pregnancy/pregnant",
+        "Stop all tea but not coffee",
+        "Caffeine is relevant only after 20 weeks"
+      ],
+      "answer": 2,
+      "rationale": "Common contemporary pregnancy advice limits caffeine to 200 mg/day . The older 300 -mg figure should not override updated counselling. Exam trap: Distinguish historical teaching figures from current clinical advice.",
+      "id": "V20-PRE-B01-10",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman asks whether 1–2 alcoholic drinks per week are proven safe during pregnancy. What is the BEST answer?",
+      "options": [
+        "They are proven safe in the first trimester",
+        "Only spirits are harmful",
+        "No safe threshold is established; recommend avoiding alcohol when planning pregnancy and during pregnancy",
+        "Alcohol is harmful only in binge drinking",
+        "Recommend switching from wine to beer"
+      ],
+      "answer": 2,
+      "rationale": "Current counselling recommends abstinence; older low-intake allowances should not be represented as proof of safety. Exam trap: A historical allowance is not evidence of a safe fetal exposure threshold.",
+      "id": "V20-PRE-B01-11",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman has a family history of an autosomal recessive condition; both partners are confirmed carriers of the same pathogenic variant. What is the risk of an affected child in EACH pregnancy?",
+      "options": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "rationale": "For two carriers of an autosomal recessive disorder: 25% affected, 50% carrier, 25% unaffected non-carrier per conception. Exam trap: Risk resets for each pregnancy; it is not reduced by a previous unaffected child.",
+      "id": "V20-PRE-B01-12",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A patient with severe pulmonary arterial hypertension wishes to conceive. What is the BEST next step?",
+      "options": [
+        "Reassure that normal BP excludes risk",
+        "Arrange urgent specialist multidisciplinary risk counselling and discuss avoiding pregnancy",
+        "Start conception immediately with routine follow-up",
+        "Offer folate as the sole intervention",
+        "Defer cardiac assessment until 20 weeks"
+      ],
+      "answer": 1,
+      "rationale": "PAH is a very high maternal-risk condition. Specialist risk stratification, optimisation, reproductive options and effective contraception are essential. Exam trap: A normal peripheral BP does not rule out severe pulmonary vascular disease.",
+      "id": "V20-PRE-B01-13",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman with stable bipolar disorder on maintenance treatment plans pregnancy. Which is the BEST general principle?",
+      "options": [
+        "Stop every psychotropic drug abruptly",
+        "Use the same drug regardless of teratogenicity",
+        "Individualise medication and relapse-risk assessment with psychiatry before conception",
+        "Wait until relapse occurs to make a plan",
+        "Assume all psychiatric medicines are contraindicated"
+      ],
+      "answer": 2,
+      "rationale": "Relapse of severe psychiatric illness can be dangerous. Medication choices and any tapering require specialist planning rather than abrupt discontinuation. Exam trap: The safest pregnancy plan is not automatically the plan with zero medication.",
+      "id": "V20-PRE-B01-14",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A woman frequently eats swordfish, unpasteurised soft cheeseand liver pâté. Which pairing of exposure and fetal risk is CORRECT?",
+      "options": [
+        "Swordfish — methylmercury neurotoxicity",
+        "Swordfish — congenital rubella",
+        "Liver — folate deficiency",
+        "Unpasteurised cheese — excess iodine",
+        "All are risk-free if eaten once weekly"
+      ],
+      "answer": 0,
+      "rationale": "High-mercury predatory fish such as swordfish can cause fetal neurodevelopmental harm; other foods have distinct microbiological or vitamin A-related risks. Exam trap: Match each food to its specific hazard rather than treating all food restrictions as the same.",
+      "id": "V20-PRE-B01-15",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "preconception",
+      "stem": "A 30-year-old woman has severe mitral stenosis and wants pregnancy. Which is the MOST appropriate preconception approach?",
+      "options": [
+        "Proceed without imaging because she is young",
+        "Review cardiac severity and consider correction of significant obstruction before conception",
+        "Start ACE inhibitor and conceive immediately",
+        "Only check a pregnancy test",
+        "Give aspirin as definitive treatment for the valve lesion"
+      ],
+      "answer": 1,
+      "rationale": "Significant left-sided obstruction requires formal specialist cardiac risk assessment; correction before conception may be appropriate. Exam trap: The lesion and functional severity determine risk, not age alone.",
+      "id": "V20-PRE-B01-16",
+      "area": "Pre-conception counselling",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A woman has 6 weeks of amenorrhoea, mild pain, a positive urine test and no intrauterine or adnexal pregnancy on expert TVUS. She is stable. What is the most accurate diagnosis?",
+      "options": [
+        "Complete miscarriage",
+        "Pregnancy of unknown location",
+        "Confirmed tubal ectopic pregnancy",
+        "Biochemical pregnancy loss"
+      ],
+      "answer": 1,
+      "rationale": "PUL describes positive pregnancy testing without a visualised intrauterine or ectopic pregnancy. Location and viability remain undetermined. Why distractors fail: A needs evidence of loss; C cannot be assumed; D is not established from a single assessment.",
+      "id": "V20-DIA-B02-01",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A stable patient with PUL has serum hCG 1,000 IU/L, rising to 1,700 IU/L after 48 hours. Which interpretation best follows NICE guidance?",
+      "options": [
+        "Ectopic pregnancy is excluded",
+        "The rise confirms a viable intrauterine pregnancy",
+        "A developing IUP is likely, but ectopic remains possible",
+        "Methotrexate is indicated immediately"
+      ],
+      "answer": 2,
+      "rationale": "A rise> 63% makes developing IUP likely; arrange follow-up TVUS (usually 7–14 days ) with safety-net advice. Why distractors fail: A/B overinterpret hCG; D risks harming a desired potentially viable pregnancy.",
+      "id": "V20-DIA-B02-02",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A stable patient with PUL has hCG 1,600 IU/L, then 2,240 IU/L after 48 hours (40% rise). What is the best next step under NICE NG126?",
+      "options": [
+        "Discharge as normal pregnancy",
+        "Treat as definite ectopic",
+        "Clinical review in the early pregnancy service within 24 hours",
+        "Repeat a urine pregnancy test after 3 weeks"
+      ],
+      "answer": 2,
+      "rationale": "A rise< 63% and fall< 50% requires clinical review within 24 hours ; symptoms take priority. Why distractors fail: A and B falsely diagnose location; D delays evaluation.",
+      "id": "V20-DIA-B02-03",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "TVUS shows an embryo with CRL 6.2 mm and no visible cardiac activity. The woman is stable and wishes to continue pregnancy. What is the best action?",
+      "options": [
+        "Diagnose miscarriage and offer evacuation",
+        "Administer methotrexate",
+        "Arrange repeat TVUS after an appropriate interval",
+        "Use a single progesterone level to confirm nonviability"
+      ],
+      "answer": 2,
+      "rationale": "CRL< 7 mm without cardiac activity is suspicious, not diagnostic; repeat imaging is needed. Why distractors fail: A applies unsafe older cutoffs; B is inappropriate; D cannot establish nonviability.",
+      "id": "V20-DIA-B02-04",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A high-quality TVUS identifies an empty intrauterine gestational sac with MSD 26 mm. Which finding most strongly supports pregnancy failure?",
+      "options": [
+        "MSD ≥25 mm without embryo",
+        "MSD ≥16 mm without embryo",
+        "No fetal pole at 5 weeks by LMP",
+        "Absent nausea"
+      ],
+      "answer": 0,
+      "rationale": "MSD ≥25 mm with no embryo is a validated diagnostic threshold when measurements and imaging are reliable. Why distractors fail: B is an obsolete unsafe threshold; C depends on dating; D is nonspecific.",
+      "id": "V20-DIA-B02-05",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "Initial TVUS demonstrates a gestational sac with yolk sac but no embryo. Which repeat-scan finding is diagnostic of failure using conservative SRU/ACR time criteria?",
+      "options": [
+        "No heartbeat 3 days later",
+        "No heartbeat 7 days later",
+        "No embryo with heartbeat at least 11 days later",
+        "hCG rising<100% at 48 hours"
+      ],
+      "answer": 2,
+      "rationale": "With a yolk sac on the initial scan, absence of an embryo with cardiac activity ≥11 days later establishes failure. Why distractors fail: A/B are too early for the specified definitive criterion; D alone is not diagnostic.",
+      "id": "V20-DIA-B02-06",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A patient with suspected pregnancy has repeatedly positive serum hCG (45 IU/L), negative urine hCG and no pregnancy on imaging. What is the best next laboratory strategy?",
+      "options": [
+        "Treat as ectopic pregnancy",
+        "Investigate heterophile-antibody assay interference",
+        "Assume normal pregnancy despite discordance",
+        "Give an hCG trigger injection"
+      ],
+      "answer": 1,
+      "rationale": "Phantom hCG due to serum heterophile antibodies is suggested by persistent serum-positive/urine-negative discordance; repeat with another assay and dilution/blocking studies. Why distractors fail: A/C overdiagnose; D confounds assessment.",
+      "id": "V20-DIA-B02-07",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A 47-year-old perimenopausal woman has persistent low serum hCG, no gestation on ultrasound and elevated gonadotropins. What alternative source should be considered?",
+      "options": [
+        "Pituitary hCG",
+        "Fetal hCG from an occult twin",
+        "Always gestational trophoblastic neoplasia",
+        "Urinary protein causing false-negative serum results"
+      ],
+      "answer": 0,
+      "rationale": "Low-level pituitary hCG can occur around menopause; evaluate clinical and laboratory context before invasive treatment. Why distractors fail: B/C are unsupported assumptions; D does not explain this pattern.",
+      "id": "V20-DIA-B02-08",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A woman with marked symptoms and an extremely high hCG-producing trophoblastic tumour has a negative qualitative test. Which assay phenomenon may explain it?",
+      "options": [
+        "Heterophile-antibody bridging",
+        "High-dose hook effect",
+        "Luteal phase defect",
+        "Low urinary specific gravity only"
+      ],
+      "answer": 1,
+      "rationale": "Antigen excess may saturate sandwich immunoassay antibodies; serial sample dilution can reveal the true result. Why distractors fail: A generally creates serum false positives; C is unrelated; D does not account for extreme antigen excess.",
+      "id": "V20-DIA-B02-09",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "In a classical indirect agglutination-inhibition pregnancy test, which result indicates pregnancy?",
+      "options": [
+        "Visible agglutination",
+        "Absence of agglutination",
+        "Only a fluorescent signal",
+        "A rising basal temperature"
+      ],
+      "answer": 1,
+      "rationale": "Patient hCG inhibits the agglutination reaction; the indirect assay is positive when agglutination is absent. Why distractors fail: A reverses the mechanism; C applies to other assays; D is not a biochemical test.",
+      "id": "V20-DIA-B02-10",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A patient at 8 weeks has a uterine souffle synchronous with her maternal pulse. Which statement is most accurate?",
+      "options": [
+        "It proves fetal viability",
+        "It is fetal cardiac activity",
+        "It is a maternal vascular sound and not definitive proof of pregnancy",
+        "It confirms a singleton pregnancy"
+      ],
+      "answer": 2,
+      "rationale": "Uterine souffle follows maternal pulse and can occur with other vascular uterine conditions. Why distractors fail: A/B confuse maternal with fetal findings; D cannot be inferred.",
+      "id": "V20-DIA-B02-11",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A patient presents at 7 weeks by uncertain LMP. Which parameter is most appropriate for first-trimester ultrasound dating once measurable?",
+      "options": [
+        "Abdominal circumference",
+        "Biparietal diameter",
+        "Crown–rump length",
+        "Femur length"
+      ],
+      "answer": 2,
+      "rationale": "CRL is preferred for early dating when technically measurable; uncertain LMP should not supersede reliable early CRL. Why distractors fail: A/B/D are used later and are less suitable for early dating.",
+      "id": "V20-DIA-B02-12",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A stable woman with desired pregnancy has hCG 3,600 IU/L and no definite intrauterine pregnancy on a single TVUS. Which is the safest interpretation?",
+      "options": [
+        "Ectopic pregnancy is proven",
+        "Immediate methotrexate is mandatory",
+        "Interpret with symptoms, imaging quality and follow-up; hCG alone cannot establish location",
+        "A viable IUP is impossible"
+      ],
+      "answer": 2,
+      "rationale": "Even a conservative discriminatory value is not a stand-alone diagnosis; avoid inadvertent interruption of a viable pregnancy. Why distractors fail: A/B/D falsely treat an hCG threshold as absolute.",
+      "id": "V20-DIA-B02-13",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A woman with PUL has hCG 2,000 IU/L falling to 800 IU/L in 48 hours and remains asymptomatic. Under NICE guidance, what is the best follow-up?",
+      "options": [
+        "No follow-up of any kind",
+        "Urine pregnancy test 14 days after the second hCG and return if positive",
+        "Immediate laparoscopy",
+        "Serum progesterone to locate pregnancy"
+      ],
+      "answer": 1,
+      "rationale": "A fall> 50% suggests a noncontinuing pregnancy but does not confirm location; provide written safety-net advice and urine test at 14 days . Why distractors fail: A lacks safety net; C is not routinely indicated; D cannot locate pregnancy.",
+      "id": "V20-DIA-B02-14",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A patient with PUL reports worsening unilateral pain and presyncope, although hCG has fallen by 55% over 48 hours. What takes priority?",
+      "options": [
+        "Reassure because hCG is falling",
+        "Wait for a routine 14-day urine test",
+        "Urgent reassessment and resuscitation as indicated for possible ectopic rupture",
+        "Repeat progesterone after 1 week"
+      ],
+      "answer": 2,
+      "rationale": "Symptoms and haemodynamic assessment supersede hCG trends; ectopic rupture can occur with falling levels. Why distractors fail: A/B/D dangerously delay assessment.",
+      "id": "V20-DIA-B02-15",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "diagnosis",
+      "stem": "A woman with suspected early pregnancy has serum hCG 12 IU/L after a negative urine home test performed late in the day. Which is the best explanation and next step?",
+      "options": [
+        "Urine testing excludes pregnancy",
+        "Early low hCG and diluted urine can explain discordance; repeat quantitative serum hCG at an appropriate interval",
+        "All serum results between 5 and 25 are tumours",
+        "A negative urine test proves miscarriage"
+      ],
+      "answer": 1,
+      "rationale": "Urine assays have higher detection thresholds and dilution reduces sensitivity; repeat testing guided by symptoms and timing. Why distractors fail: A/D overstate urine-test accuracy; C is false.",
+      "id": "V20-DIA-B02-16",
+      "area": "Diagnosis of pregnancy",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 7-week pregnant woman has no symptoms or comorbidity and wants to delay her first visit until 16 weeks because “nothing is useful yet.” What is the best response?",
+      "options": [
+        "Routine booking may be deferred until the 20-week anomaly scan",
+        "Arrange booking ideally by 10 weeks for risk assessment, counselling and screening",
+        "Order no tests before quickening",
+        "Arrange routine vaginal examination every 2 weeks",
+        "Reassure that antenatal care improves outcomes only after 28 weeks"
+      ],
+      "answer": 1,
+      "rationale": "Early booking detects treatable disease, determines needs and starts screening; the remaining options miss important first-trimester prevention and screening.",
+      "id": "V20-ANT-B03-01",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 12-week primigravida has a previous episode of severe depression, limited transport, and hypertension diagnosed before conception. Her BP today is normal on treatment. Which classification best informs her care?",
+      "options": [
+        "Low risk because the current BP is normal",
+        "High risk only if fetal growth becomes abnormal",
+        "Risk profile is dynamic and includes treated disease and psychosocial barriers",
+        "Mental health history is irrelevant to ANC",
+        "All risk should be assessed only in the third trimester"
+      ],
+      "answer": 2,
+      "rationale": "Treated chronic hypertension and depression remain historical risks; transport barriers affect care access. Current normal BP does not erase previous disease.",
+      "id": "V20-ANT-B03-02",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 36-year-old with one previous term live birth has spontaneous conception. Which statement best represents contemporary risk counselling?",
+      "options": [
+        "Age 35 is an absolute indication for caesarean delivery",
+        "The term “elderly primigravida” describes every pregnant woman ≥35",
+        "Aneuploidy and comorbidity risk merit individualised assessment, not age-only intervention",
+        "Chromosomal screening is unnecessary after 35",
+        "Maternal age is irrelevant if LMP is certain"
+      ],
+      "answer": 2,
+      "rationale": "Older maternal age affects baseline probability and counselling but alone mandates neither delivery mode nor one screening decision. The historic term “elderly primigravida” is not standard modern language.",
+      "id": "V20-ANT-B03-03",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A G6P5 patient had previous PPH, placenta praevia and a caesarean birth. The current pregnancy is 9 weeks. What is the best booking action?",
+      "options": [
+        "Treat as low risk because she has five live children",
+        "Assess recurrent haemorrhage and placental risk, prior uterine scar, and refer appropriately",
+        "Schedule a home birth as her default option",
+        "Ignore the prior placenta location",
+        "Wait to review records until labour"
+      ],
+      "answer": 1,
+      "rationale": "Grand multiparity, prior haemorrhage, placenta praevia and CS are distinct recurrent maternal risks. Early placental/uterine and records assessment matters.",
+      "id": "V20-ANT-B03-04",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "An 8-week pregnant woman had a previous tubal ectopic pregnancy and now reports mild unilateral pelvic pain. Which booking priority is best?",
+      "options": [
+        "Defer evaluation until fetal movements begin",
+        "Estimate EDD using fundal height",
+        "Establish pregnancy location promptly with appropriate TVUS and clinical assessment",
+        "Diagnose ectopic solely from the pain",
+        "Perform routine digital vaginal examinations at every visit"
+      ],
+      "answer": 2,
+      "rationale": "Previous ectopic plus pain raises ectopic risk; location and stability assessment take priority. Symptoms alone do not prove ectopic and SFH cannot date an 8 -week pregnancy.",
+      "id": "V20-ANT-B03-05",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 29-week pregnant woman with uncertain LMP is anxious because her symphysis-fundal height is 26 cm on a single examination. What is the best next step?",
+      "options": [
+        "Correct her EDD using that single SFH",
+        "Diagnose FGR definitively",
+        "Review dating, plot serial SFH and arrange growth ultrasound if small for dates is suspected",
+        "Perform immediate induction",
+        "Repeat SFH every day for a week"
+      ],
+      "answer": 2,
+      "rationale": "Single SFH can be inaccurate; dated gestation, trajectory and sonography determine follow-up. Do not redetermine EDD from SFH.",
+      "id": "V20-ANT-B03-06",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A G2P1 at 18 weeks has BP 134/82 mmHg and no proteinuria or symptoms. Which statement is best?",
+      "options": [
+        "Pregnancy hypertension is diagnosed by any BP above 130/80",
+        "The 140/90 mmHg diagnostic threshold remains important; assess trends and risk",
+        "Immediate IV antihypertensive therapy is mandatory",
+        "BP monitoring is unnecessary before 24 weeks",
+        "Diastolic Korotkoff IV is always mandatory"
+      ],
+      "answer": 1,
+      "rationale": "Pregnancy-specific diagnostic threshold remains ≥140 / 90 mmHg , with clinical assessment of trend and risk. 130 / 80 is not sufficient alone to label gestational hypertension.",
+      "id": "V20-ANT-B03-07",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 33-year-old at 27 weeks reports left calf swelling and tenderness for 24 hours, without dyspnoea. Which is the single best next step?",
+      "options": [
+        "Reassure that physiological oedema is characteristically unilateral",
+        "Advise massage and review in a month",
+        "Urgent suspected-DVT assessment and compression ultrasonography pathway",
+        "Diagnose pre-eclampsia on oedema alone",
+        "Provide diuretics empirically"
+      ],
+      "answer": 2,
+      "rationale": "New painful unilateral swelling is a DVT red flag, even without dyspnoea. Oedema alone cannot diagnose pre-eclampsia and massage/diuresis risks delay.",
+      "id": "V20-ANT-B03-08",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "An uncomplicated singleton pregnancy is being followed with SFH. At 24+0 weeks, which approach matches NICE NG201?",
+      "options": [
+        "Begin SFH assessment now; do not routinely measure more than every 2 weeks",
+        "Begin SFH before the pregnancy is dated at 6 weeks",
+        "Measure SFH only once, at 40 weeks",
+        "Ignore an SFH trend suggesting SGA",
+        "Replace all growth ultrasounds with SFH in high-risk cases"
+      ],
+      "answer": 0,
+      "rationale": "NICE offers SFH at visits after 24+0 weeks , not more than every two weeks when routinely measured; suspected SGA should trigger ultrasound.",
+      "id": "V20-ANT-B03-09",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "At 37+1 weeks, abdominal palpation suggests the hard ballotable fetal head is in the uterine fundus. What is the best next step?",
+      "options": [
+        "Document cephalic lie without further assessment",
+        "Confirm suspected breech presentation by ultrasound and discuss management options",
+        "Induce vaginal labour at once",
+        "Perform a routine vaginal examination for pelvimetry",
+        "Reassure that an upper-pole head always indicates cephalic presentation"
+      ],
+      "answer": 1,
+      "rationale": "A hard round head in the fundus suggests breech; at 37+1 confirm with ultrasound before ECV/delivery counselling, not blind induction.",
+      "id": "V20-ANT-B03-10",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "During abdominal palpation, the clinician stands facing the patient’s feet and advances both hands down the lower uterus. Which Leopold manoeuvre and purpose?",
+      "options": [
+        "First grip: estimate liquor volume alone",
+        "Second grip: identify fetal limbs only",
+        "Third grip: determine fetal heart rate",
+        "Fourth grip: assess descent and head flexion/attitude",
+        "Pinard test: diagnose fetal viability"
+      ],
+      "answer": 3,
+      "rationale": "Fourth Leopold grip is performed facing the feet to assess descent, engagement and cephalic prominence/flexion.",
+      "id": "V20-ANT-B03-11",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 10-week woman has BMI 34 kg/m². She asks whether “all pregnant women must gain 13 kg” because her book says so. Which advice is best?",
+      "options": [
+        "A universal 13-kg gain applies regardless of starting BMI",
+        "She must lose weight rapidly throughout pregnancy",
+        "Discuss BMI-specific healthy weight change and nutrition; consider GDM risk assessment",
+        "Ignore BMI until the third trimester",
+        "Advise strict fasting to prevent macrosomia"
+      ],
+      "answer": 2,
+      "rationale": "NICE NG247 ( 2025 ) promotes BMI-sensitive counselling; source mean weight gain is not a universal target. Obesity also changes GDM screening risk.",
+      "id": "V20-ANT-B03-12",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "An asymptomatic woman at 30 weeks requests weekly digital cervical examinations to predict preterm labour. Best response?",
+      "options": [
+        "Offer weekly examination as it reliably predicts PTB",
+        "Offer digital examination because SFH cannot be measured",
+        "Routine serial pelvic exams do not reliably predict PTB and are not indicated without a reason",
+        "An abnormal bimanual examination diagnoses FGR",
+        "Routine pelvimetry can accurately predict cephalopelvic disproportion"
+      ],
+      "answer": 2,
+      "rationale": "Serial routine digital examinations have no proven role in predicting uncomplicated preterm birth; perform pelvic exams for specific indications.",
+      "id": "V20-ANT-B03-13",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 25-year-old pregnant healthcare worker reports occupational contact with anaesthetic gases, a prior puerperal DVT and a family member with thrombophilia. What is the best booking approach?",
+      "options": [
+        "Record only the current pregnancy symptoms",
+        "Focus solely on maternal age",
+        "Conduct exposure and VTE-risk assessments and plan targeted prevention/referral",
+        "Ignore occupation as workplace exposure is never obstetrically relevant",
+        "Delay risk review until after birth"
+      ],
+      "answer": 2,
+      "rationale": "Previous puerperal VTE and suspected thrombophilia plus hazardous exposure require targeted risk assessment and preventive pathway, not routine-only care.",
+      "id": "V20-ANT-B03-14",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A woman with limited English, unstable housing and previous postpartum depression declines additional visits. Which is the most appropriate care strategy?",
+      "options": [
+        "Label her non-compliant and end care",
+        "Address communication and social barriers sensitively; offer interpreters and tailored accessible support",
+        "Omit all mental health screening",
+        "Replace all necessary physical assessment with one automated message",
+        "Assume her companion can consent on her behalf"
+      ],
+      "answer": 1,
+      "rationale": "Respectful privacy, interpreter access, screening and support are integral to effective ANC. Neither partner presence nor missed visits removes patient autonomy.",
+      "id": "V20-ANT-B03-15",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A clinician feels the smooth fetal BACK on the maternal left and multiple small parts on the right. Which grip primarily yields this finding?",
+      "options": [
+        "First/fundal grip",
+        "Second/umbilical grip",
+        "Third/Pawlik grip",
+        "Fourth pelvic grip",
+        "Digital vaginal examination"
+      ],
+      "answer": 1,
+      "rationale": "Second/umbilical Leopold grip differentiates smooth fetal back from irregular small parts and helps position fetal heart auscultation.",
+      "id": "V20-ANT-B03-16",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A woman books at 9 weeks with Hb 10.6 g/dL, MCV 72 fL and normal ferritin. She has no iron-deficiency symptoms. Which next action best explains the microcytosis?",
+      "options": [
+        "Begin iron indefinitely without further testing",
+        "Arrange haemoglobinopathy carrier testing / Hb electrophoresis",
+        "Recheck Hb only in labour",
+        "Diagnose iron-deficiency anaemia despite normal iron stores",
+        "Assume normal physiological haemodilution"
+      ],
+      "answer": 1,
+      "rationale": "Low MCV with normal ferritin requires assessment for thalassaemia/haemoglobinopathy; haemodilution does not explain microcytosis. Why distractors fail: A/D ignore differential diagnosis; C delays diagnosis; E explains Hb change but not microcytosis.",
+      "id": "V20-ANT-B04-01",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "At 12+3 weeks, a woman asks whether a high-risk combined NT/PAPP-A/free β-hCG result proves trisomy 21. Which response is most accurate?",
+      "options": [
+        "It is diagnostic of fetal karyotype",
+        "An anomaly scan alone will confirm the karyotype",
+        "Offer counselling about diagnostic testing (CVS/amnio as appropriate)",
+        "Repeat the combined screen daily",
+        "A normal fetal heart rate rules out trisomy 21"
+      ],
+      "answer": 2,
+      "rationale": "Combined screening estimates likelihood; fetal chromosomal diagnosis requires an appropriate invasive diagnostic test after counselling. Why distractors fail: A/B/E overinterpret screening; D is not clinically useful.",
+      "id": "V20-ANT-B04-02",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "Which second-trimester marker pattern classically favours trisomy 21 on a quadruple screen?",
+      "options": [
+        "AFP high, hCG low, uE3 high, inhibin low",
+        "AFP low, uE3 low, hCG high, inhibin A high",
+        "AFP low, hCG low, uE3 low, inhibin high",
+        "AFP high with normal remaining markers",
+        "All four markedly high"
+      ],
+      "answer": 1,
+      "rationale": "Classical Down syndrome quadruple screening shows ↓AFP, ↓uE3, ↑hCG, ↑inhibin A. Why distractors fail: A/D suggest other differential diagnoses; C corresponds more to trisomy 18 except inhibin; E is nonspecific.",
+      "id": "V20-ANT-B04-03",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "An otherwise healthy woman has low PAPP-A and elevated screening risk but normal second-trimester anomaly ultrasound. What does a normal anomaly scan prove?",
+      "options": [
+        "It excludes aneuploidy",
+        "It negates all previous screening results",
+        "It prevents the need for counselling",
+        "It does not by itself exclude aneuploidy; discuss diagnostic options",
+        "It proves normal placenta and growth for all gestation"
+      ],
+      "answer": 3,
+      "rationale": "A structural scan evaluates anatomy; aneuploidy can exist without an obvious structural anomaly. Why distractors fail: A/B/C/E treat a screening result or one scan as a definitive diagnosis.",
+      "id": "V20-ANT-B04-04",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A woman with BMI 34 kg/m² has risk-based GDM testing at 26 weeks under NICE NG3. A 75-g OGTT gives fasting 5.7 and 2-hour 7.2 mmol/L. Best interpretation?",
+      "options": [
+        "Normal because 2-hour glucose is below 7.8",
+        "GDM according to NICE fasting threshold",
+        "Diagnose overt diabetes because fasting exceeds 5.6",
+        "Repeat with a 50-g challenge to validate NICE",
+        "Screening is unnecessary without symptoms"
+      ],
+      "answer": 1,
+      "rationale": "Under NICE NG3, GDM is diagnosed with fasting ≥5.6 or 2-h ≥7.8 mmol/L on a 75-g OGTT. Why distractors fail: A ignores fasting threshold; C confuses overt DM and GDM; D mixes protocols; E ignores risk-based screening.",
+      "id": "V20-ANT-B04-05",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 10-week woman has fasting plasma glucose 132 mg/dL and HbA1c 6.8%. Which management framing is correct?",
+      "options": [
+        "Wait until the routine 24–28-week GDM screen",
+        "Classify as overt/pre-existing diabetes detected in pregnancy and arrange early specialist care",
+        "Diagnose GDM only if 2-hour OGTT is raised",
+        "Reassure because pregnancy physiologically increases glucose",
+        "Offer no fetal anomaly assessment"
+      ],
+      "answer": 1,
+      "rationale": "Booking values in the diabetic range suggest overt diabetes, with early pregnancy organogenesis implications. Why distractors fail: A/C delay or misclassify; D/E are unsafe.",
+      "id": "V20-ANT-B04-06",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A RhD-negative, unsensitised woman attends at 28 weeks. Which plan best reflects appropriate routine assessment?",
+      "options": [
+        "No need for antibody review after initial booking",
+        "Determine the newborn's blood group before giving antenatal prophylaxis",
+        "Repeat antibody evaluation and offer local routine anti-D prophylaxis if indicated",
+        "Treat the woman as already alloimmunised",
+        "Anti-D is only needed if bleeding occurs"
+      ],
+      "answer": 2,
+      "rationale": "Repeat antibody testing and prophylaxis per local RhD pathway; unsensitised RhD-negative status is not alloimmunisation. Why distractors fail: A/E omit routine prevention; B delays antenatal prevention; D confuses sensitisation and RhD status.",
+      "id": "V20-ANT-B04-07",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "At 36+5 weeks, an asymptomatic woman in a US-model ANC clinic has unknown GBS status. What is the routine screening approach?",
+      "options": [
+        "Universal transabdominal ultrasound for GBS",
+        "Rectovaginal GBS culture at 36+0–37+6 weeks",
+        "Empirical oral penicillin for all women before labour",
+        "No GBS management is ever needed",
+        "Routine culture should only be done postpartum"
+      ],
+      "answer": 1,
+      "rationale": "US ACOG model uses universal rectovaginal culture at 36+0–37+6 weeks and intrapartum prophylaxis when indicated; UK practice differs. Why distractors fail: A/D/E are incorrect tests/timing; C misuses antepartum therapy.",
+      "id": "V20-ANT-B04-08",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "At the 20-week scan the placenta reaches the internal cervical os. The woman is asymptomatic. Best follow-up?",
+      "options": [
+        "Routine digital cervical examination now",
+        "Arrange placental localisation follow-up near 32 weeks; TVUS if indicated",
+        "Book emergency caesarean now",
+        "Diagnose accreta solely from low placenta",
+        "No further assessment is needed"
+      ],
+      "answer": 1,
+      "rationale": "Low-lying placenta commonly requires follow-up localisation; TVUS is safe and precise. Avoid digital vaginal exam in unexplained APH until placenta praevia excluded. Why distractors fail: A risks haemorrhage; C/D are premature diagnoses; E misses follow-up.",
+      "id": "V20-ANT-B04-09",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A low-risk singleton woman at 30 weeks has normal fetal growth and movements. She requests weekly routine CTG, Doppler and growth ultrasound to 'ensure safety'. What is the best response?",
+      "options": [
+        "Order all three for every low-risk pregnancy",
+        "Explain no routine benefit; continue standard ANC and assess if symptoms/risk arise",
+        "Weekly CTG is mandatory from 24 weeks",
+        "Use Doppler to replace blood pressure checks",
+        "Book delivery at 34 weeks"
+      ],
+      "answer": 1,
+      "rationale": "Routine CTG, Doppler and serial growth ultrasound are not indicated in uncomplicated low-risk pregnancies. Why distractors fail: A/C are overtesting; D/E omit core assessment or add harm.",
+      "id": "V20-ANT-B04-10",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "Serial SFH measurements plateau in a 31-week singleton pregnancy. The woman has chronic hypertension. What is the next appropriate test?",
+      "options": [
+        "Recalculate EDD from SFH",
+        "Diagnose FGR without imaging",
+        "Obtain ultrasound EFW/AC, amniotic fluid and umbilical artery Doppler as indicated",
+        "Immediate elective caesarean regardless of fetal assessment",
+        "Repeat SFH every morning for seven days"
+      ],
+      "answer": 2,
+      "rationale": "Suspected FGR in a high-risk pregnancy requires sonographic biometry, AFV and appropriate Doppler/monitoring. Why distractors fail: A/B confuse screening and diagnosis; D is premature; E does not replace fetal assessment.",
+      "id": "V20-ANT-B04-11",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "At 29 weeks, a woman with prior pertussis vaccination asks about Tdap. Best recommendation in a current ACOG-type programme?",
+      "options": [
+        "Only give Tdap in first pregnancy",
+        "Offer Tdap at 27–36 weeks in each pregnancy despite previous doses",
+        "Live intranasal pertussis vaccine is preferred",
+        "Defer until six months postpartum",
+        "Give MMR instead"
+      ],
+      "answer": 1,
+      "rationale": "Maternal Tdap each pregnancy in the 27–36-week window maximises infant passive protection. Why distractors fail: A/D ignore each-pregnancy recommendation; C/E are wrong products.",
+      "id": "V20-ANT-B04-12",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A pregnant woman at 33 weeks asks which RSV vaccine may be considered under a current eligible seasonal US programme. Which is correct?",
+      "options": [
+        "Any RSV vaccine at any gestation",
+        "Maternal Pfizer RSVpreF (Abrysvo), within 32+0–36+6 weeks when locally eligible",
+        "MMR as an RSV substitute",
+        "Live intranasal influenza vaccine",
+        "RSV vaccine only at booking"
+      ],
+      "answer": 1,
+      "rationale": "ACOG/CDC maternal RSV strategy is product-, timing- and season-specific; availability and national policy matter. Why distractors fail: A/C/D/E ignore product and gestational criteria.",
+      "id": "V20-ANT-B04-13",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A woman undergoing assisted reproduction has a day-5 embryo transfer on 10 October. Without an earlier ultrasound discrepancy, what is the calculated EDD interval?",
+      "options": [
+        "Transfer date plus 280 days",
+        "Transfer date plus 266 days",
+        "Transfer date plus 261 days",
+        "Transfer date plus 273 days",
+        "Use quickening to calculate EDD"
+      ],
+      "answer": 2,
+      "rationale": "A day-5 embryo transfer is at gestational age 2w5d; 280 − 19 = 261 days remain. Why distractors fail: A ignores embryo age; B uses fertilisation interval rather than remaining time; D/E wrong method.",
+      "id": "V20-ANT-B04-14",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "A 31-week pregnancy patient has painful calf swelling after a 9-hour flight. Which advice is best?",
+      "options": [
+        "Pregnancy oedema is always bilateral; no assessment needed",
+        "Start massage and diuretics",
+        "Assess urgently for VTE; do not attribute unilateral pain to travel alone",
+        "Defer all tests until delivery",
+        "Request routine cervical length instead of leg assessment"
+      ],
+      "answer": 2,
+      "rationale": "Unilateral pain/swelling with pregnancy and immobility warrants prompt VTE assessment, not reassurance. Why distractors fail: A/B/D/E miss a potentially life-threatening diagnosis.",
+      "id": "V20-ANT-B04-15",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "An adolescent with irregular menses and nausea attends with an older partner who insists on answering all questions. What is the most appropriate initial clinical approach?",
+      "options": [
+        "Assume no pregnancy because menses are irregular",
+        "Arrange sensitive private history, pregnancy testing, safeguarding and consent-aware care",
+        "Inform the partner without seeing the patient alone",
+        "Start routine labour induction",
+        "Avoid assessment until a parent can accompany her"
+      ],
+      "answer": 1,
+      "rationale": "Adolescent pregnancy assessment must include confidential, nonjudgmental clinical screening and safeguarding while following local legal requirements. Why distractors fail: A lacks diagnostic caution; C/E undermine confidentiality/safety; D is unrelated.",
+      "id": "V20-ANT-B04-16",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "1. A 16-year-old arrives with intermittent abdominal pain and uncertain menstrual dates. Her older partner insists on answering questions for her. A urine pregnancy test is positive. What is the BEST immediate integrated step?",
+      "options": [
+        "Perform routine dietary counselling with the partner present and defer all other questions.",
+        "Obtain a private, consent-aware and safeguarding-sensitive history while checking stability and early pregnancy location.",
+        "Recommend caesarean delivery because pregnancy in adolescents automatically causes CPD.",
+        "Inform the partner of all laboratory results before discussing the results with the adolescent.",
+        "Delay ultrasound until 20 weeks because dating by LMP is enough."
+      ],
+      "answer": 1,
+      "rationale": "Pregnancy symptoms need location/stability assessment, while adolescent care requires confidential, respectful, safeguarding-aware consultation under local law. Why distractors fail: A/C/E omit urgent risk; D fails autonomy/confidentiality.",
+      "id": "V20-ANT-B05-01",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "2. A 17-year-old first-time pregnant woman has poor nutritional intake and no known deficiency. Which intake value is the most specific age-related exam fact?",
+      "options": [
+        "Calcium 600 mg/day because she is still growing.",
+        "Iron 100 mg/day as mandatory treatment in all adolescents.",
+        "Calcium 1,300 mg/day for pregnancy at age 14–18.",
+        "Vitamin D 50,000 IU every day for all adolescents.",
+        "No prenatal folic acid is required before 19 years."
+      ],
+      "answer": 2,
+      "rationale": "Pregnant adolescents aged 14–18 have calcium RDA ~1300 mg/day, with iron/folate and energy assessment individualized. Why distractors fail: RDA is not a routine therapeutic megadose; other options fabricate treatment.",
+      "id": "V20-ANT-B05-02",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "3. A 36-year-old healthy multipara at 30 weeks has a normal growth scan and normal blood pressure. She is worried because the book says every pregnancy over age 35 must be induced at 39 weeks. Which is the BEST advice under ACOG/SMFM consensus?",
+      "options": [
+        "Age 36 mandates antenatal NST twice weekly from 32 weeks.",
+        "Age alone at 35–39 is not an automatic 39-week induction indication; individualise risk and plan.",
+        "All pregnancy screening is unnecessary once anatomic ultrasound is normal.",
+        "Age over 35 mandates elective caesarean birth.",
+        "Induce at 37 weeks to prevent all stillbirth."
+      ],
+      "answer": 1,
+      "rationale": "ACOG/SMFM differentiates age 35–39 from age ≥40 for additional surveillance and 39-week delivery. Why distractors fail: A/D/E impose age-only interventions without indicated evidence; C confuses screening types.",
+      "id": "V20-ANT-B05-03",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "4. A 41-year-old nulliparous woman with a well-dated singleton has normal serial growth and no complications. What is the most appropriate delivery plan under the cited US consensus?",
+      "options": [
+        "Expectant management until 42 weeks regardless of age.",
+        "Elective caesarean at 36 weeks because of age.",
+        "No discussion of surveillance is warranted if growth is normal.",
+        "Offer age-appropriate fetal surveillance and plan delivery at 39+0–39+6 weeks.",
+        "Date pregnancy again using late femur length."
+      ],
+      "answer": 3,
+      "rationale": "Under ACOG/SMFM, ≥40 at anticipated birth merits surveillance and 39-week delivery in well-dated pregnancies. Why distractors fail: Anatomical/growth normality does not erase age-related stillbirth risk; age is not automatic CS.",
+      "id": "V20-ANT-B05-04",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "5. A 38-year-old nulliparous woman with BMI 33 kg/m² has a singleton pregnancy and no chronic illness. Which preeclampsia prophylaxis statement is MOST accurate?",
+      "options": [
+        "Aspirin is never appropriate in pregnancies aged ≥35.",
+        "Aspirin is mandatory with any single moderate risk factor.",
+        "Age ≥35 plus another moderate factor such as obesity may support low-dose aspirin under US risk criteria.",
+        "Use therapeutic heparin instead of aspirin for every AMA pregnancy.",
+        "Aspirin should be started only after preeclampsia develops."
+      ],
+      "answer": 2,
+      "rationale": "Age ≥35 and obesity are separate moderate PE-risk factors; aspirin selection depends on adopted risk criteria and timing. Why distractors fail: A/B/D/E ignore risk stratification and prevention timing.",
+      "id": "V20-ANT-B05-05",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "6. A G7P6 woman has three prior caesarean births. At the anomaly scan the placenta is anterior and covers the os. Which complication must the team specifically evaluate?",
+      "options": [
+        "Gestational diabetes solely due to parity.",
+        "Placenta accreta spectrum in the setting of previa over a uterine scar.",
+        "Fetal aneuploidy because of grand multiparity.",
+        "Uncomplicated breech solely from placenta site.",
+        "Normal physiological placental migration regardless of scars."
+      ],
+      "answer": 1,
+      "rationale": "Prior repeat CS plus placenta previa is a classic PAS risk combination; referral and focused imaging are important. Why distractors fail: Parity alone does not decide risk; scar and placenta location do.",
+      "id": "V20-ANT-B05-06",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "7. A 30-year-old has an IVF singleton after PGT-A; the first trimester scan is reassuring. She refuses aneuploidy counselling because “PGT-A proves the fetus has a normal karyotype.” Which is correct?",
+      "options": [
+        "PGT-A eliminates all chromosomal and mosaicism risks.",
+        "Only ultrasound is allowed after ART.",
+        "Diagnostic amniocentesis is mandatory for all IVF pregnancies.",
+        "Prenatal screening and diagnostic options should still be offered and explained after PGT-A.",
+        "IVF excludes fetal structural anomalies."
+      ],
+      "answer": 3,
+      "rationale": "SMFM offers prenatal genetic screening and diagnostic options even after PGT-A; invasive testing remains a choice after counselling. Why distractors fail: PGT-A is not proof of a normal fetal karyotype; mandatory amnio is also wrong.",
+      "id": "V20-ANT-B05-07",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "8. At 22 weeks, an uncomplicated singleton IVF pregnancy has normal anatomy and cervix length, but there is an eccentric cord insertion. What does SMFM emphasize?",
+      "options": [
+        "No placental or cord assessment is needed because it is singleton.",
+        "Serial weekly cervical length examinations for all IVF patients.",
+        "Detailed review of placental location, cord insertion and vasa previa risk with targeted imaging.",
+        "Therapeutic LMWH for the entire pregnancy solely because of IVF.",
+        "Elective CS at 34 weeks."
+      ],
+      "answer": 2,
+      "rationale": "SMFM emphasizes detailed fetal anatomy and placental/cord evaluation including vasa previa; serial CL is not routine for IVF alone. Why distractors fail: A/B/D/E reflect omissions or unjustified invasive/interventional actions.",
+      "id": "V20-ANT-B05-08",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "9. A 28-year-old conceived with IVF. She has no prior VTE, no OHSS, no obesity and no other PE risk. What is the BEST preventive drug strategy?",
+      "options": [
+        "LMWH plus aspirin universally.",
+        "Neither aspirin nor LMWH is automatic solely for IVF; assess additional indications.",
+        "Therapeutic aspirin 300 mg/day until labour.",
+        "Start LMWH when pregnancy test becomes positive in every ART conception.",
+        "Start warfarin for placental risk."
+      ],
+      "answer": 1,
+      "rationale": "SMFM: IVF alone is not indication for LDA; no routine anticoagulation in absence of VTE/OHSS factors. Why distractors fail: A/C/D/E indiscriminately expose the patient to medication risk.",
+      "id": "V20-ANT-B05-09",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "10. An IVF singleton at 35+4 weeks has normal growth, no maternal disease and asks whether the pregnancy needs testing or delivery simply due to IVF. Which is best under SMFM #60?",
+      "options": [
+        "Begin daily CTG from the time of embryo transfer.",
+        "Plan CS at 36+0 weeks.",
+        "Offer weekly fetal surveillance by 36+0 weeks and shared decision-making on induction at 39 weeks.",
+        "No additional risk discussion is ever needed after IVF.",
+        "Use a late 36-week scan to reset IVF-based EDD."
+      ],
+      "answer": 2,
+      "rationale": "SMFM suggests weekly surveillance beginning by 36 weeks and shared discussion about 39-week induction; no routine preterm delivery. Why distractors fail: Surveillance does not imply cesarean or redating.",
+      "id": "V20-ANT-B05-10",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "11. A 9-week pregnant woman has persistent vomiting, 5% weight loss, ketotic breath and oliguria. She is admitted for IV fluids. Which intervention should precede any dextrose infusion?",
+      "options": [
+        "Furosemide to treat dehydration.",
+        "IV oxytocin.",
+        "Thiamine supplementation.",
+        "High-dose vitamin A.",
+        "A 75-g oral glucose tolerance test."
+      ],
+      "answer": 2,
+      "rationale": "Thiamine before dextrose prevents Wernicke encephalopathy in prolonged starvation or severe hyperemesis; assess electrolytes and fluid status. Why distractors fail: Dextrose without thiamine can precipitate neurological deterioration; others are irrelevant.",
+      "id": "V20-ANT-B05-11",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "12. At 26 weeks a pregnant woman complains of headache and backache. BP is 164/112 mmHg, she has blurred vision and epigastric pain. What is the BEST next action?",
+      "options": [
+        "Reassure that backache and migraine are minor pregnancy symptoms.",
+        "Treat only with an antacid and review in one week.",
+        "Emergency assessment and management for severe hypertensive disease/pre-eclampsia.",
+        "Order routine pelvic girdle physiotherapy before measuring BP again.",
+        "Use a single urine dipstick to exclude severe disease."
+      ],
+      "answer": 2,
+      "rationale": "Severe-range BP and neurological/RUQ symptoms are red flags requiring urgent PE pathway regardless of common coincident complaints. Why distractors fail: Benign symptoms do not override severe maternal disease indicators.",
+      "id": "V20-ANT-B05-12",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "13. A 30-week woman reports nocturnal painful left calf swelling for 18 hours after a long trip. A junior doctor labels it leg cramp and recommends massage. What is the best action?",
+      "options": [
+        "Massage the leg vigorously as first-line treatment.",
+        "Order urgent suspected DVT evaluation and appropriate compression ultrasonography.",
+        "Reassure because pregnancy-related cramps are almost always unilateral.",
+        "Give B6 in megadoses before examination.",
+        "Wait until she has chest pain to investigate."
+      ],
+      "answer": 1,
+      "rationale": "New unilateral swollen tender calf in pregnancy requires DVT pathway, not massage or empiric supplementation. Why distractors fail: Travel risk and asymmetry are the examiner clues; PE may develop without chest pain.",
+      "id": "V20-ANT-B05-13",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "14. A 34-week pregnant woman has severe night-time itching of palms and soles, no primary rash, and normal ALT. The next best step is?",
+      "options": [
+        "Reassure that normal ALT excludes ICP.",
+        "Use only skin emollient; no testing is necessary.",
+        "Arrange serum bile acids with LFT assessment and repeat if symptoms persist.",
+        "Start an antihistamine and cancel all antenatal appointments.",
+        "Diagnose vaginal candidiasis."
+      ],
+      "answer": 2,
+      "rationale": "ICP may present with palmar/plantar pruritus and normal initial transaminases; bile acids are essential and repeat may be needed. Why distractors fail: Normal LFT does not reliably exclude ICP; fetal risk stratification depends on bile-acid levels.",
+      "id": "V20-ANT-B05-14",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "15. A 32-year-old at 31 weeks has urinary frequency but now reports drinking 5 L/day and passing>3.5 L of urine daily; no dysuria. What is the best reasoning?",
+      "options": [
+        "Urinary frequency always means UTI.",
+        "True polyuria is a normal pregnancy finding requiring no evaluation.",
+        "Assess glycaemia, electrolytes and urine concentration for diabetes mellitus or gestational DI.",
+        "Give empirical antibiotics for four weeks.",
+        "Assume PPROM if urine is clear."
+      ],
+      "answer": 2,
+      "rationale": "Large-volume polyuria >3 L/day differs from normal frequency; gestational DI or DM warrants evaluation. Why distractors fail: Do not confuse symptom count with total urine output.",
+      "id": "V20-ANT-B05-15",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
+    },
+    {
+      "chapterId": "antenatal",
+      "stem": "16. A 29-week pregnant woman suddenly develops breathlessness, pleuritic chest pain and near-syncope. SpO2 is 91%. Her booking notes mention “physiological dyspnoea is common.” What is the single best next step?",
+      "options": [
+        "Reassure and arrange routine review in 4 weeks.",
+        "Advise a home breathing exercise without examination.",
+        "Investigate possible pulmonary embolism with urgent maternal stabilisation and specialist assessment.",
+        "Treat with oral antacid only.",
+        "Assume anxiety because pregnancy increases ventilation."
+      ],
+      "answer": 2,
+      "rationale": "Sudden hypoxic dyspnoea and pleuritic pain are PE red flags and override benign physiological breathlessness. Why distractors fail: The source phrase applies only to gradual benign symptoms, not hypoxia or collapse.",
+      "id": "V20-ANT-B05-16",
+      "area": "Antenatal care",
+      "type": "SBA",
+      "reviewStatus": "Author approval indicated; independent guideline verification not documented",
+      "source": "Dr Safwat Notes 2026 — Chapters 01–03 V2.0",
+      "sourceDate": "Source supplied 2026-11-30",
+      "difficulty": "Mixed"
     }
   ]
 }
